@@ -1,0 +1,77 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pacifico", cursive;
+}
+h1{
+    font-size: 48px;
+    text-align: center;
+}
+
+body{
+    background:url(images/background.png);
+    overflow-x: hidden;
+     background-size: 100% 100%;
+    min-height: 100vh;
+}
+.image , .text {
+    display: inline-block;
+}
+
+.image {
+    width: 33%;
+    
+}
+.image img{
+    width: 100%;
+    
+}
+.text{
+    width: 60%;
+    vertical-align: top;
+    line-height: 380%;
+}
+
+.penguins img{
+    display: inline-block;
+    width:24%;
+   
+}
+.image img:active{
+    transform:rotate(360deg) ;
+    transition: 1s ease-in ;
+
+}
+
+.NIGGA:active{
+    transform: rotate(360deg);
+    transition: 2s ease-in ;
+
+}
+.NIGGUH:active{
+    transform: rotate(360deg);
+    transition: 2s ease-in ;
+
+}
+.THIRD:active{
+    transform: rotate(360deg);
+    transition: 2s ease-in ;
+
+}
+.FOURTH:active{
+    transform: rotate(360deg);
+    transition: 2s ease-in ;
+
+}
+h1:hover{
+    color: red;
+    transition: 1s ease;
+    opacity:0;
+    filter: blur(15px);
+
+
+}
